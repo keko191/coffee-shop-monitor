@@ -48,7 +48,7 @@
     "maps_url": "https://maps.google.com/?cid=12331239612851889787&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
   },
   "ChIJQw3S0iDYdUgRzH4Vdf6ytVQ": {
-    "business_status": "OPERATIONAL",
+    "business_status": "CLOSED_TEMPORARILY",
     "name": "Costa Coffee",
     "address": "Unit 54, Woking GU21 6GH, UK",
     "maps_url": "https://maps.google.com/?cid=6103981675926355660&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
@@ -1831,8 +1831,8 @@
   },
   "ChIJJ1MGx5MTdkgRtbCN0qWiwac": {
     "business_status": "OPERATIONAL",
-    "name": "Costa Coffee",
-    "address": "Hoover Bldg, Western Ave, Perivale, Greenford UB6 8DW, UK",
+    "name": "Costa Coffee - Tesco Hoover Building",
+    "address": "Hoover Building, Western Ave, Perivale, Greenford UB6 8DF, UK",
     "maps_url": "https://maps.google.com/?cid=12088121707924926645&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
   },
   "ChIJKfc-BLQPdkgRGJYqeBKt9KE": {
@@ -2054,7 +2054,7 @@
   "ChIJ73i2NgADdkgRSxVxm8RLjx4": {
     "business_status": "OPERATIONAL",
     "name": "Costa Express",
-    "address": "70 Wapping Ln, London E1W 2RD, UK",
+    "address": "Ground and Basement, 70 Wapping Ln, London E1W 2RD, UK",
     "maps_url": "https://maps.google.com/?cid=2202062050601014603&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
   },
   "ChIJjybQLLUcdkgRVTMYjw3jCWU": {
@@ -2630,7 +2630,7 @@
   "ChIJx5DP3Wa72EcRhIJoa6pMa0k": {
     "business_status": "OPERATIONAL",
     "name": "Costa Coffee",
-    "address": "NEXT, Gallows Corner Retail Park, Romford RM3 0AD, UK",
+    "address": "Next, Gallows Corner Retail Park, Colchester Rd, Romford RM3 0AD, UK",
     "maps_url": "https://maps.google.com/?cid=5290406482106942084&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
   },
   "ChIJO7T_mma72EcRVfw9R8LmPiU": {
@@ -3578,7 +3578,7 @@
   "ChIJpfIIUACx2EcRnVTmbiH44aY": {
     "business_status": "OPERATIONAL",
     "name": "Costa Coffee",
-    "address": "NEXT, Bluewater Shopping Centre, Dartford, Greenhithe DA9 9SB, UK",
+    "address": "Next, Bluewater Shopping Centre, Dartford, Greenhithe DA9 9SB, UK",
     "maps_url": "https://maps.google.com/?cid=12025165302534132893&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
   },
   "ChIJ-2lwbxu22EcRV5A4PH2K_ro": {
