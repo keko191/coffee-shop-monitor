@@ -54,7 +54,7 @@
     "maps_url": "https://maps.google.com/?cid=8485071087634033318&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
   },
   "ChIJ-zx-0ibYdUgRryoy3BLp6U4": {
-    "business_status": "OPERATIONAL",
+    "business_status": "CLOSED_TEMPORARILY",
     "name": "Starbucks Coffee",
     "address": "48 Mercia Walk, Woking GU21 6XX, UK",
     "maps_url": "https://maps.google.com/?cid=5686332271744920239&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
@@ -462,7 +462,7 @@
     "maps_url": "https://maps.google.com/?cid=4150904824045037897&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
   },
   "ChIJ_XiGPiHudUgRpeG-_BUQe9c": {
-    "business_status": "OPERATIONAL",
+    "business_status": "CLOSED_PERMANENTLY",
     "name": "Starbucks Coffee",
     "address": "Ifield Ave, Crawley RH10 8LR, UK",
     "maps_url": "https://maps.google.com/?cid=15527021826910642597&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
@@ -1260,7 +1260,7 @@
     "maps_url": "https://maps.google.com/?cid=13986895639256351032&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
   },
   "ChIJm67_vhPH2EcRXolWPdVZKh0": {
-    "business_status": "OPERATIONAL",
+    "business_status": "CLOSED_PERMANENTLY",
     "name": "Starbucks Coffee",
     "address": "Festival Way, Basildon SS14 3WB, UK",
     "maps_url": "https://maps.google.com/?cid=2101590948513745246&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
